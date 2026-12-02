@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products - Product Review System</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>Product Review System</h1>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="#">Login</a>
+        </nav>
+
+    </header>
+
+
+    <!-- SEARCH SECTION -->
+
+    <section class="search-section">
+
+        <h2>Explore Our Products</h2>
+
+        <p>Find the best products based on customer reviews.</p>
+
+        <input type="text" id="search"
+        placeholder="Search products...">
+
+    </section>
+
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="container">
+
+
+        <!-- FILTER SIDEBAR -->
+
+        <aside class="filters">
+
+            <h2>Filters</h2>
+
+            <h3>Category</h3>
+
+            <select id="category">
+
+                <option value="all">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Fashion">Fashion</option>
+                <option value="Accessories">Accessories</option>
+
+            </select>
+
+
+            <h3>Price Range</h3>
+
+            <select id="price">
+
+                <option value="all">All Prices</option>
+                <option value="low">Below ₹1000</option>
+                <option value="medium">₹1000 - ₹10000</option>
+                <option value="high">Above ₹10000</option>
+
+            </select>
+
+
+            <h3>Customer Rating</h3>
+
+            <select id="rating">
+
+                <option value="all">All Ratings</option>
+                <option value="4">4 Stars & Above</option>
+                <option value="3">3 Stars & Above</option>
+
+            </select>
+
+
+            <button onclick="filterProducts()">
+                Apply Filter
+            </button>
+
+            <button onclick="resetFilters()">
+                Reset
+            </button>
+
+        </aside>
+
+
+        <!-- PRODUCT SECTION -->
+
+        <main id="products">
+
+            <h2>Available Products</h2>
+
+            <div class="product-list" id="productList">
+
+
+                <!-- PRODUCT 1 -->
+
+                <div class="product"
+                data-name="Laptop"
+                data-category="Electronics"
+                data-price="45000"
+                data-rating="4.5">
+
+                    <div class="emoji">💻</div>
+
+                    <h3>Laptop</h3>
+
+                    <p>Price: ₹45,000</p>
+
+                    <p class="stars">★★★★★ (4.5)</p>
+
+                    <a href="/product" class="view-btn">
+                        View Product
+                    </a>
+
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+
+                <div class="product"
+                data-name="Mobile Phone"
+                data-category="Electronics"
+                data-price="15000"
+                data-rating="4">
+
+                    <div class="emoji">📱</div>
+
+                    <h3>Mobile Phone</h3>
+
+                    <p>Price: ₹15,000</p>
+
+                    <p class="stars">★★★★☆ (4.0)</p>
+
+                    <a href="/product" class="view-btn">
+                        View Product
+                    </a>
+
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+
+                <div class="product"
+                data-name="Headphones"
+                data-category="Accessories"
+                data-price="800"
+                data-rating="3.5">
+
+                    <div class="emoji">🎧</div>
+
+                    <h3>Headphones</h3>
+
+                    <p>Price: ₹800</p>
+
+                    <p class="stars">★★★★☆ (3.5)</p>
+
+                    <a href="/product" class="view-btn">
+                        View Product
+                    </a>
+
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+
+                <div class="product"
+                data-name="Shoes"
+                data-category="Fashion"
+                data-price="2000"
+                data-rating="4.5">
+
+                    <div class="emoji">👟</div>
+
+                    <h3>Shoes</h3>
+
+                    <p>Price: ₹2,000</p>
+
+                    <p class="stars">★★★★★ (4.5)</p>
+
+                    <a href="/product" class="view-btn">
+                        View Product
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Product Review System</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="{{ url_for('static', filename='js/script.js') }}">
+    </script>
+
+</body>
+</html>
+

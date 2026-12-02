@@ -1,0 +1,833 @@
+
+/* =========================================
+   PREMIUM PRODUCT REVIEW SYSTEM
+   Theme: Charcoal, Cream and Gold
+========================================= */
+
+:root {
+    --dark: #18201f;
+    --dark-light: #26312e;
+    --cream: #f7f5ef;
+    --white: #ffffff;
+    --gold: #b99a60;
+    --gold-light: #dfc99c;
+    --text: #292d2a;
+    --muted: #777c76;
+    --border: #e8e3d8;
+    --shadow: 0 10px 35px rgba(24, 32, 31, 0.07);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   1. PREMIUM HEADER
+========================================= */
+
+header {
+    background: var(--dark);
+    color: var(--white);
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 1px;
+    color: var(--gold-light);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #eeeeea;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold-light);
+}
+
+
+/* =========================================
+   2. HOME PAGE HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 480px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(15, 24, 22, 0.65),
+            rgba(15, 24, 22, 0.65)
+        ),
+        url("../images/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(34px, 5vw, 58px);
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero h3 {
+    color: var(--gold-light);
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #eeeeea;
+    margin-bottom: 30px;
+}
+
+
+/* PREMIUM BUTTON */
+
+.hero-btn,
+button,
+.view-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #181e1b;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-btn:hover,
+button:hover,
+.view-btn:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   3. HOME PAGE ABOUT SECTION
+========================================= */
+
+.about {
+    padding: 75px 8%;
+    text-align: center;
+    background: var(--white);
+}
+
+.about h2,
+.features h2,
+.how-it-works h2,
+.explore h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   4. FEATURES CARDS
+========================================= */
+
+.features {
+    padding: 75px 6%;
+    text-align: center;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.feature-card {
+    background: white;
+    padding: 35px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.feature-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   5. HOW IT WORKS
+========================================= */
+
+.how-it-works {
+    background: white;
+    padding: 70px 6%;
+    text-align: center;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.steps div {
+    background: var(--cream);
+    padding: 25px 15px;
+    border-radius: 8px;
+}
+
+.steps h3 {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+
+/* =========================================
+   6. EXPLORE SECTION
+========================================= */
+
+.explore {
+    text-align: center;
+    background: var(--dark);
+    color: white;
+    padding: 65px 20px;
+}
+
+.explore h2 {
+    color: var(--gold-light);
+}
+
+.explore p {
+    margin-bottom: 20px;
+    color: #eeeeea;
+}
+
+
+/* =========================================
+   7. SEARCH SECTION
+========================================= */
+
+.search-section {
+    padding: 55px 20px;
+    text-align: center;
+    background: #ede8dc;
+}
+
+.search-section h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: normal;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.search-section p {
+    color: var(--muted);
+}
+
+.search-section input {
+    width: min(600px, 90%);
+    padding: 15px 20px;
+    margin-top: 22px;
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-section input:focus {
+    border-color: var(--gold);
+}
+
+
+/* =========================================
+   8. PRODUCTS PAGE LAYOUT
+========================================= */
+
+.container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 45px 5%;
+}
+
+.filters {
+    width: 260px;
+    min-width: 260px;
+    background: white;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    box-shadow: var(--shadow);
+}
+
+.filters h2 {
+    font-family: Georgia, serif;
+    color: var(--dark);
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.filters h3 {
+    margin-top: 24px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: var(--dark);
+}
+
+.filters select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: white;
+    color: var(--text);
+}
+
+.filters button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+main {
+    flex: 1;
+    min-width: 0;
+}
+
+main h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    color: var(--dark);
+}
+
+
+/* =========================================
+   9. PRODUCT GRID
+========================================= */
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.product {
+    background: white;
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.product-img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    background: #f8f7f3;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+.emoji {
+    font-size: 60px;
+    padding: 30px;
+}
+
+.product h3 {
+    color: var(--dark);
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+.product p {
+    color: var(--muted);
+    margin: 8px 0;
+}
+
+.product .stars,
+.stars,
+.rating {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.view-btn {
+    margin-top: 12px;
+}
+
+
+/* =========================================
+   10. PRODUCT DETAILS PAGE
+========================================= */
+
+.product-container {
+    display: flex;
+    gap: 45px;
+    align-items: center;
+    padding: 55px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 1200px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.product-image {
+    flex: 1;
+    min-height: 320px;
+    background: #f8f7f3;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.details-img {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    padding: 20px;
+}
+
+.product-emoji {
+    font-size: 120px;
+}
+
+.product-info {
+    flex: 1;
+}
+
+.product-info h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.product-info p {
+    margin: 12px 0;
+    color: var(--muted);
+}
+
+.price {
+    font-size: 30px;
+    color: var(--dark);
+    margin: 15px 0;
+}
+
+
+/* =========================================
+   11. DESCRIPTION
+========================================= */
+
+.description,
+.reviews,
+.write-review {
+    max-width: 1200px;
+    margin: 35px auto;
+    width: 90%;
+    padding: 35px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    box-shadow: var(--shadow);
+}
+
+.description h2,
+.reviews h2,
+.write-review h2 {
+    color: var(--dark);
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+
+/* =========================================
+   12. REVIEWS PAGE
+========================================= */
+
+.page-title {
+    text-align: center;
+    padding: 50px 20px;
+    background: #ede8dc;
+}
+
+.page-title h2 {
+    font-family: Georgia, serif;
+    color: var(--dark);
+    font-size: 36px;
+    font-weight: normal;
+}
+
+.page-title p {
+    color: var(--muted);
+}
+
+.summary {
+    background: white;
+    text-align: center;
+    margin: 35px auto;
+    width: 90%;
+    max-width: 700px;
+    padding: 35px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.summary h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    color: var(--dark);
+}
+
+.reviews-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    width: 90%;
+}
+
+.reviews-container h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.review-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 25px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+}
+
+.review-card h3 {
+    color: var(--dark);
+}
+
+.review-card p {
+    margin-top: 8px;
+    color: var(--muted);
+}
+
+.product-name {
+    color: var(--gold) !important;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   13. LOGIN PAGE
+========================================= */
+
+.login-container {
+    min-height: 78vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: #ede8dc;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    box-shadow: var(--shadow);
+}
+
+.login-box h2 {
+    font-family: Georgia, serif;
+    text-align: center;
+    font-size: 31px;
+    color: var(--dark);
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin: 8px 0 25px;
+}
+
+.login-box label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 7px;
+    color: var(--dark);
+}
+
+.login-box input[type="email"],
+.login-box input[type="password"] {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    margin-bottom: 18px;
+}
+
+.login-box input:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.remember {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.remember label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.remember a,
+.register-link a {
+    color: #9b7b3e;
+}
+
+.login-box button {
+    width: 100%;
+}
+
+.register-link {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   14. REVIEW FORMS
+========================================= */
+
+.write-review label {
+    display: block;
+    margin: 15px 0 6px;
+    font-weight: bold;
+    color: var(--dark);
+}
+
+.write-review input,
+.write-review select,
+.write-review textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: white;
+    font: inherit;
+}
+
+.write-review textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.write-review input:focus,
+.write-review select:focus,
+.write-review textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+
+/* =========================================
+   15. FOOTER
+========================================= */
+
+footer {
+    background: var(--dark);
+    color: #eeeeea;
+    padding: 25px 15px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   16. SUCCESS MESSAGE
+========================================= */
+
+#message,
+#reviewMessage {
+    margin-top: 15px;
+    color: #477b56;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   17. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .feature-container,
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .filters {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .hero {
+        min-height: 380px;
+        padding: 50px 20px;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .product-container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .product-image {
+        width: 100%;
+        min-height: 250px;
+    }
+
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-container,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .description,
+    .reviews,
+    .write-review {
+        padding: 22px;
+    }
+
+    .login-box {
+        padding: 25px;
+    }
+
+}

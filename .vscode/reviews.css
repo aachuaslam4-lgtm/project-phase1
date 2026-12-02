@@ -1,0 +1,203 @@
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* HEADER */
+
+header {
+    background: #172554;
+    color: white;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+
+/* PAGE TITLE */
+
+.page-title {
+    background: #dbeafe;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.page-title h2 {
+    color: #172554;
+    font-size: 30px;
+}
+
+.page-title p {
+    margin-top: 10px;
+}
+
+
+/* REVIEW SUMMARY */
+
+.summary {
+    background: white;
+    text-align: center;
+    margin: 30px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.summary h1 {
+    font-size: 40px;
+    color: #172554;
+}
+
+.stars {
+    color: #f59e0b;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* REVIEWS CONTAINER */
+
+.reviews-container {
+    margin: 30px;
+}
+
+.reviews-container h2 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+
+/* REVIEW CARDS */
+
+.review-card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.review-card h3 {
+    color: #172554;
+}
+
+.product-name {
+    color: #555;
+    margin: 5px 0;
+}
+
+
+/* WRITE REVIEW FORM */
+
+.write-review {
+    background: white;
+    margin: 30px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.write-review h2 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+.write-review label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.write-review input,
+.write-review select,
+.write-review textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.write-review textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+
+/* BUTTON */
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+
+/* MESSAGE */
+
+#message {
+    margin-top: 15px;
+    color: #16a34a;
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .summary,
+    .reviews-container,
+    .write-review {
+        margin: 15px;
+    }
+
+}

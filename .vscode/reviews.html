@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Reviews - Product Review System</title>
+
+    <link rel="stylesheet"
+    href="reviews.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>Product Review System</h1>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="reviews.html">Reviews</a>
+        </nav>
+
+    </header>
+
+
+    <!-- PAGE TITLE -->
+
+    <section class="page-title">
+
+        <h2>Customer Reviews</h2>
+
+        <p>Read what our customers say about our products.</p>
+
+    </section>
+
+
+    <!-- REVIEW SUMMARY -->
+
+    <section class="summary">
+
+        <h2>Overall Customer Feedback</h2>
+
+        <h1>4.5 / 5</h1>
+
+        <p class="stars">★★★★★</p>
+
+        <p>Based on customer ratings</p>
+
+    </section>
+
+
+    <!-- CUSTOMER REVIEWS -->
+
+    <section class="reviews-container">
+
+        <h2>All Reviews</h2>
+
+
+        <!-- REVIEW 1 -->
+
+        <div class="review-card">
+
+            <h3>Rahul</h3>
+
+            <p class="product-name">Product: Laptop</p>
+
+            <p class="stars">★★★★★</p>
+
+            <p>
+                Excellent product. Good performance
+                and very useful for students.
+            </p>
+
+        </div>
+
+
+        <!-- REVIEW 2 -->
+
+        <div class="review-card">
+
+            <h3>Anu</h3>
+
+            <p class="product-name">Product: Mobile Phone</p>
+
+            <p class="stars">★★★★☆</p>
+
+            <p>
+                Good mobile phone with good features
+                and battery performance.
+            </p>
+
+        </div>
+
+
+        <!-- REVIEW 3 -->
+
+        <div class="review-card">
+
+            <h3>Arun</h3>
+
+            <p class="product-name">Product: Headphones</p>
+
+            <p class="stars">★★★★☆</p>
+
+            <p>
+                Sound quality is good.
+                Comfortable to use.
+            </p>
+
+        </div>
+
+
+        <!-- REVIEW 4 -->
+
+        <div class="review-card">
+
+            <h3>Meera</h3>
+
+            <p class="product-name">Product: Shoes</p>
+
+            <p class="stars">★★★★★</p>
+
+            <p>
+                Very comfortable and stylish.
+                Good quality for the price.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- WRITE A REVIEW -->
+
+    <section class="write-review">
+
+        <h2>Write Your Review</h2>
+
+        <form id="reviewForm">
+
+            <label>Your Name</label>
+
+            <input type="text" id="username"
+            placeholder="Enter your name" required>
+
+
+            <label>Select Product</label>
+
+            <select id="productName" required>
+
+                <option value="">Select Product</option>
+
+                <option value="Laptop">Laptop</option>
+
+                <option value="Mobile Phone">Mobile Phone</option>
+
+                <option value="Headphones">Headphones</option>
+
+                <option value="Shoes">Shoes</option>
+
+            </select>
+
+
+            <label>Your Rating</label>
+
+            <select id="userRating" required>
+
+                <option value="5">5 Stars</option>
+
+                <option value="4">4 Stars</option>
+
+                <option value="3">3 Stars</option>
+
+                <option value="2">2 Stars</option>
+
+                <option value="1">1 Star</option>
+
+            </select>
+
+
+            <label>Your Review</label>
+
+            <textarea id="userReview"
+            placeholder="Write your review here..."
+            required></textarea>
+
+
+            <button type="submit">
+                Submit Review
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Product Review System</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="reviews.js">
+    </script>
+
+</body>
+</html>
